@@ -1,0 +1,23 @@
+minimumReleaseAge: 4320 # 3 days
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 10080 # 7 days
+
+# Peer dependencies
+strictPeerDependencies: true
+
+# CLI Settings
+engineStrict: true
+
+# Build Settings
+sideEffectsCache: false
+
+# Other Settings
+catalogMode: strict
+savePrefix: "~"
+
+# Workspaces
+packages:
+  - apps/*
+  - packages/*
+  - packages/*/*
+  - e2e/*
