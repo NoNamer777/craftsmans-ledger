@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Personal lessons, kept next to docs/agents/lessons.md
+docs/agents/lessons.local.md
+
+# Editor
+.idea/*
+!.idea/markdown.xml
+!.idea/prettier.xml
+!.idea/runConfigurations/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+.directory
+
+# Logs and test output
+*.log
+logs/
