@@ -45,7 +45,7 @@ A throwaway prototype that reads saves runs alongside steps 1 and 2. [The bigges
 
 ### Step 1 in detail
 
-1. A public page that lists a few items from the database.
+1. A public page that lists a few items, added to the database by a seed command on the server.
 2. Admin sign-in, in three slices: email and password with 2FA, then passkeys, then password reset by email.
 3. Adding and editing items, with an edit history.
 4. Item search, filters, and detail pages.
