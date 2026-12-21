@@ -17,7 +17,7 @@ While playing, it is hard to see:
 - what to fix before the next season,
 - which available recipe earns the most.
 
-Existing companion tools cover part of this. In the maker's own village, the production and consumption figures of the tool used so far don't match the game, even after correcting its rates. Its screens are also cluttered and hard to navigate.
+Dynasty Ledger, an existing companion tool, covers part of this. In the maker's own village, its production and consumption figures don't match the game, even after correcting every production rate. Its screens are also hard for the maker to navigate.
 
 ## What sets it apart
 
@@ -112,7 +112,7 @@ When a name has no mapping, the admin links it to an existing entry or creates a
 
 ## The biggest risk
 
-Accurate production is the main reason to build this app, and it is unproven. A save records what the whole village produced, not what each building or villager made. Correcting the rates in an existing tool didn't fix its results, so the way it works out what a village makes may be wrong too.
+Accurate production is the main reason to build this app, and it is unproven. A save records what the whole village produced, not what each building or villager made. Correcting every production rate in Dynasty Ledger didn't fix its results, so the way it works out what a village makes may be wrong too.
 
 The prototype must therefore answer two questions:
 
