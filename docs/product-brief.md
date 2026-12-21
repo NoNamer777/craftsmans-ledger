@@ -4,7 +4,7 @@ Craftsman's Ledger is a companion web app for the game Medieval Dynasty. It answ
 
 ## Who it is for
 
-The first user is its maker, whose needs decide what gets built. The site is public, so other players can use it too, but their wishes don't set the scope of the first versions.
+It is built first for its maker, whose needs decide what gets built. The site is public, so other players can use it too, but their wishes don't set the scope of the first versions.
 
 The project also exists to learn from. Usefulness decides what gets built, and learning decides how.
 
