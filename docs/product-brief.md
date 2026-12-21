@@ -123,7 +123,7 @@ If the second answer is no, step 10 is reconsidered before anything is built tow
 
 ### Accuracy target
 
-The goal is an exact match with the game, or as close to one as saves allow. The prototype passes at a lower bar: a predicted season total is within 10% of what the save records, or within one item for small amounts.
+The goal is an exact match with the game, or as close to one as saves allow. The prototype passes at a lower bar: a predicted season total is within 10% of what the save records, or within one item, whichever is larger.
 
 It must reach that bar for two different buildings, over two seasons each, with each tested villager's skill recorded per season. Those seasons can't be ones the rates were worked out from, and each tested item must have only one source in the village.
 
