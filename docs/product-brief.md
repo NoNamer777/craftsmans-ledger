@@ -117,7 +117,7 @@ Accurate production is the main reason to build this app, and it is unproven. A 
 The prototype must therefore answer two questions:
 
 1. Can saves be read reliably in the browser?
-2. Can what one building, such as a woodshed, makes in a season be predicted from a few saves with known villagers?
+2. Can a few saves with known villagers predict what one building, such as a woodshed, makes in a season?
 
 If the second answer is no, step 10 is reconsidered before anything is built toward it.
 
