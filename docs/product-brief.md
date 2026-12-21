@@ -125,7 +125,7 @@ If the second answer is no, step 10 is reconsidered before anything is built tow
 
 The goal is an exact match with the game, or as close to one as saves allow. The prototype passes at a lower bar: a predicted season total is within 10% of what the save records, or within one item for small amounts.
 
-It must reach that bar for two different buildings, over two seasons each. Those seasons can't be ones the rates were worked out from, and each tested item must have only one source in the village.
+It must reach that bar for two different buildings, over two seasons each, with each tested villager's skill recorded per season. Those seasons can't be ones the rates were worked out from, and each tested item must have only one source in the village.
 
 After the prototype, every remaining difference is a lead to follow: a missing factor, a wrong rate, or chance in the game itself. The app shows how far its predictions have been off, so players know how much to trust them.
 

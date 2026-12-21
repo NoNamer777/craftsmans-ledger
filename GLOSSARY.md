@@ -99,7 +99,7 @@ The number of each **Item** that a **Save** says the **Village** made over a day
 _Avoid_: Output, production
 
 **Production Rate**:
-How much of an **Item** one **Villager** makes in a day in a given **Building**, worked out from **Snapshots**.
+How much of an **Item** one **Villager** at a given **Skill** makes in a day in a given **Building**, worked out from **Snapshots**.
 _Avoid_: Speed, output, estimate
 
 **Shortage**:
