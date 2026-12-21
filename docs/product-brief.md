@@ -94,7 +94,7 @@ When a name has no mapping, the admin links it to an existing entry or creates a
 ## Constraints
 
 - **Screens:** every feature works on extra-wide desktop, desktop, tablet, and mobile screens.
-- **Game support:** the latest version, both maps, and the DLC, with owned DLC marked per playthrough.
+- **Game support:** the latest version, every map, and each DLC that adds content, with owned DLC marked per playthrough.
 - **Art:** AI-generated to begin with, following one written style guide and using no game images as input. Human-made art may replace it if the project gains traction. A missing picture never holds up an entry.
 - **Hosting:** self-hosted at `craftsmans-ledger.nl.eu.org`.
 - **Email:** sent from the project's own domain through a dedicated service, over standard SMTP.
