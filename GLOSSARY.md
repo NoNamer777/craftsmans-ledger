@@ -38,6 +38,10 @@ _Avoid_: Internal name, save ID, game ID
 The link from one **Game Name** to one **Catalog** entry. An entry can have several **Mappings**.
 _Avoid_: Alias, translation
 
+**Admin**:
+A person who can edit the **Catalog** through the admin portal.
+_Avoid_: Moderator, editor, superuser
+
 ### Playthrough
 
 **Player**:

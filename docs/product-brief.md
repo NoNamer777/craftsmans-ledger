@@ -38,7 +38,7 @@ Each step is delivered as one or more thin slices that work end to end.
 6. **Available recipes,** with profit filtered to those.
 7. **Villagers,** entered by hand.
 8. **Save import,** which fills in steps 5 to 7 and adds the items in storage.
-9. **History:** snapshots, and the production each save records.
+9. **History:** snapshots, and the recorded production of each save.
 10. **Production rates** worked out from snapshots, followed by village profit and shortages.
 
 A throwaway prototype that reads saves runs alongside steps 1 and 2. [The biggest risk](#the-biggest-risk) says what it must prove.
@@ -84,11 +84,11 @@ When a name has no mapping, the admin links it to an existing entry or creates a
 
 ## Accounts and access
 
-- There are two roles, admin and user. The first admin is created by a command on the server.
+- There are two roles: admin, and player for everyone else. The first admin is created by a command on the server.
 - Sign-up stays closed until syncing exists.
 - People sign in with a passkey, or with email and password.
 - A passkey counts as both factors. A password needs an authenticator app code as its second factor, with one-time recovery codes as the fallback.
-- 2FA is required for admins and optional for users.
+- 2FA is required for admins and optional for players.
 - The admin portal is part of the app, under `/admin`. The server checks the role on every request.
 
 ## Constraints
@@ -112,12 +112,12 @@ When a name has no mapping, the admin links it to an existing entry or creates a
 
 ## The biggest risk
 
-Accurate production is the main reason to build this app, and it is unproven. A save records what the whole village produced, not what each building or villager made. Correcting the rates in an existing tool didn't fix its results, so the way output is calculated may be wrong too.
+Accurate production is the main reason to build this app, and it is unproven. A save records what the whole village produced, not what each building or villager made. Correcting the rates in an existing tool didn't fix its results, so the way it works out what a village makes may be wrong too.
 
 The prototype must therefore answer two questions:
 
 1. Can saves be read reliably in the browser?
-2. Can the real output of one building, such as a woodshed, be predicted from a few saves with known workers?
+2. Can what one building, such as a woodshed, makes in a season be predicted from a few saves with known villagers?
 
 If the second answer is no, step 10 is reconsidered before anything is built toward it.
 
