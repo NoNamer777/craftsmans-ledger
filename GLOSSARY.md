@@ -23,7 +23,7 @@ A way to turn a set of input **Items** into an output **Item**.
 _Avoid_: Blueprint, formula
 
 **Scheme**:
-An unlock bought with coins, once the **Technology** allows it, that makes a **Recipe** usable.
+An unlock that makes a **Recipe** usable once the **Technology** allows it. Most are bought with coins; some come with a **Building**.
 _Avoid_: Blueprint, plan
 
 **Technology**:
