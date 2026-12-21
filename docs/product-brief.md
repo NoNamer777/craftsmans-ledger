@@ -32,7 +32,7 @@ Each step is delivered as one or more thin slices that work end to end.
 
 1. **Items:** admin sign-in, the admin portal, and item lookup.
 2. **Buildings:** admin portal and lookup.
-3. **Recipes:** admin portal and lookup, linked to items and buildings.
+3. **Recipes, technology, and schemes:** admin portal and lookup, with recipes linked to items and buildings, and schemes to their recipes and technology.
 4. **Hand-crafting profit** for each recipe, shown per item and per hour of work. Ingredients the player gathered count at the price they would sell for.
 5. **Playthrough records:** skills, technology, schemes, and built buildings, entered by hand.
 6. **Available recipes,** with profit filtered to those.
